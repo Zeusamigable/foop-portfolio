@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# Zeus Raphael Labog Amigable: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> An enthusiastic student learning to code for his future.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm Zeus Amigable. I am planning to take Computer Science in Ateneo de Davao University College. I enjoy exploring different programming languages, such as C and Python, and recently have taken a liking to learning AWS.
 
 ---
 
@@ -38,55 +38,51 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before entering this strand, I thought programming would be a very exciting subject to learn since it connects to my interest in computers. 
+Now, I realize programming is so much more complicated, but I have learned plenty from the lessons Sir Kibs taught us. I may still be far from being a professional programmer, but at least I have started.
 
 ### The program I'm proudest of
-...
+In Control Structures, inside the Nested Loops, break and continue folder, there is a program called Classroom Seat Plan, which reads the number of rows and number of seats per row. I am proud of that because it made me realize how fun loops can be and how heavily they are utilized in software.
 
 ### The program that almost made me give up
-...
+In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly made me quit. Arrays are not my forte, and trying to integrate them is very complicated for me as it felt overwhelming. 
 
 ---
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned the basics and rules of using Java, including data types, variables and operators. These basics served as the stepping stone I needed to understand how Java logic works. Using Scanner methods like nextInt() and nextDouble() made saving user input into variables straightforward, and using printf() to format and display those values on one line made my output much cleaner.
+- **What was hard, and what helped:** (User Input). Handling user input with Scanner tripped me up at first when mixing different data types, but practicing short input-output exercises like BMI Check and checking my syntax helped me get comfortable with it.
+- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** This lesson introduced if-else statements, switch cases, and nested loops, which are very essential for any rookie programmer. I learned how user input shapes a program's output depending on the conditions it meets, and how while, do-while, and for loops allow me to repeat actions automatically like accumulating deposits in Savings Goal instead of typing the same code over and over again. 
+- **What was hard, and what helped:** (E-Wallet Program). Building the E-Wallet Program was tough because I didn't know how to manage switch menu options, conditions, and loops all together in one flow. Breaking my code into smaller steps helped me catch errors early.
+- **My best program here:** [Savings Goal](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** Using methods made my code much cleaner and compact by letting me reuse prompts and calculations easily. I love using methods because they make my program easier to maintain. Arrays, on the other hand, let me store multiple values of the same data type in one place, such as storing scores and using a for loop with .length in other programs, making it great for organizing groups of data quickly.
+- **What was hard, and what helped:** (Hands-On Activity). The Hands-On-Activity was difficult because I didn't know how to properly utilize arrays. It took patience but in the end, I got it working because I broke down each line of code to make sure it was right.
+- **My best program here:** [Grade Classification](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** Translating a UML diagram into a java file became much easier once I understood how classes work. Classes act like blueprints while objects hold the real-world details which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting initial private field values easier and faster alongside getters and setters.
+- **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect it with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return through getters.
+- **My best program here:** [School Coop Item](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so it won't always be copy and pasted. Using extends makes creating specialized subclasses much faster and with "@Override", it lets me customize a subclass's behavior, like printing a brand new output such as an item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
+- **What was hard, and what helped:** (School Coop Item (Inheritance)). The School Coop Item (Inheritance) felt tricky when you shouldn't forget to add extends and super() in other subclasses. Reviewing how the parent and child classes work and connect helped everything click.
+- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance)
 
 ---
 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+Yes- as I continued participating in the lessons and coding activities, I am still certain of taking CS for college. Learning the fundamentals of Java showed me that even when debugging gets frustrating, solving a problem and watching my code finally work is genuinely rewarding. Pre-CS confirmed that this is the field I want to pursue. 
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+Continue to strive harder and don't be intimidated when your code doesn't work on the first try. With AI rapidly changing our profession, we should always self-learn just to catch up but always take time to understand how and why your code works. Keep practicing and remember that even small progress counts.
