@@ -54,27 +54,27 @@ In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics and rules of using Java, including data types, variables and operators. These basics served as the stepping stone I needed to understand how Java logic works. Using Scanner methods like nextInt() and nextDouble() made saving user input into variables straightforward, and using printf() to format and display those values on one line made my output much cleaner.
 - **What was hard, and what helped:** (User Input). Handling user input with Scanner tripped me up at first when mixing different data types, but practicing short input-output exercises like BMI Check and checking my syntax helped me get comfortable with it.
-- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/)
+- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/amigable.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** This lesson introduced if-else statements, switch cases, and nested loops, which are very essential for any rookie programmer. I learned how user input shapes a program's output depending on the conditions it meets, and how while, do-while, and for loops allow me to repeat actions automatically like accumulating deposits in Savings Goal instead of typing the same code over and over again. 
 - **What was hard, and what helped:** (E-Wallet Program). Building the E-Wallet Program was tough because I didn't know how to manage switch menu options, conditions, and loops all together in one flow. Breaking my code into smaller steps helped me catch errors early.
-- **My best program here:** [Savings Goal](02-Control-Structures/Looping%20Statements/Savings%20Goal)
+- **My best program here:** [Savings Goal](02-Control-Structures/Looping%20Statements/Savings%20Goal/amigable.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** Using methods made my code much cleaner and more compact by letting me reuse prompts and calculations easily. I love using methods because they make my program easier to maintain. Arrays, on the other hand, let me store multiple values of the same data type in one place, such as storing scores and using a for loop with .length in other programs, making them great for organizing groups of data quickly.
 - **What was hard, and what helped:** (Hands-On Activity). The Hands-On Activity was difficult because I didn't know how to properly utilize arrays. It took patience, but in the end, I got it working because I broke down each line of code to make sure it was right.
-- **My best program here:** [Grade Classificiation](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classificiation](03-Methods-and-Arrays/Grade%20Classificiation/amigable.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** Translating a UML diagram into a Java file became much easier once I understood how classes work. Classes act like blueprints while objects hold the real-world details, which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting initial private field values easier and faster alongside getters and setters.
 - **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return through getters.
-- **My best program here:** [School Coop Item](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so they won't always be copied and pasted. Using extends makes creating specialized subclasses much faster, and with "@Override", it lets me customize a subclass's behavior, like printing a brand new output such as an item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
 - **What was hard, and what helped:** (School Coop Item (Inheritance)). The School Coop Item (Inheritance) felt tricky when you shouldn't forget to add extends and super() in other subclasses. Reviewing how the parent and child classes work and connect helped everything click.
-- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java)
 
 ---
 
