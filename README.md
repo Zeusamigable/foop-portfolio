@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm Zeus Amigable. I am planning to take Computer Science in Ateneo de Davao University College. I enjoy exploring different programming languages, such as C and Python, and recently have taken a liking to learning AWS.
+Hi! I'm Zeus Amigable. I am planning to take Computer Science at Ateneo de Davao University College. I enjoy exploring different programming languages, such as C and Python, and recently have taken a liking to learning AWS.
 
 ---
 
@@ -62,17 +62,17 @@ In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly
 - **My best program here:** [Savings Goal](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** Using methods made my code much cleaner and compact by letting me reuse prompts and calculations easily. I love using methods because they make my program easier to maintain. Arrays, on the other hand, let me store multiple values of the same data type in one place, such as storing scores and using a for loop with .length in other programs, making it great for organizing groups of data quickly.
-- **What was hard, and what helped:** (Hands-On Activity). The Hands-On-Activity was difficult because I didn't know how to properly utilize arrays. It took patience but in the end, I got it working because I broke down each line of code to make sure it was right.
-- **My best program here:** [Grade Classification](03-Methods-and-Arrays)
+- **What I learned:** Using methods made my code much cleaner and more compact by letting me reuse prompts and calculations easily. I love using methods because they make my program easier to maintain. Arrays, on the other hand, let me store multiple values of the same data type in one place, such as storing scores and using a for loop with .length in other programs, making them great for organizing groups of data quickly.
+- **What was hard, and what helped:** (Hands-On Activity). The Hands-On Activity was difficult because I didn't know how to properly utilize arrays. It took patience, but in the end, I got it working because I broke down each line of code to make sure it was right.
+- **My best program here:** [Grade Classificiation](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** Translating a UML diagram into a java file became much easier once I understood how classes work. Classes act like blueprints while objects hold the real-world details which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting initial private field values easier and faster alongside getters and setters.
-- **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect it with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return through getters.
+- **What I learned:** Translating a UML diagram into a Java file became much easier once I understood how classes work. Classes act like blueprints while objects hold the real-world details, which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting initial private field values easier and faster alongside getters and setters.
+- **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return through getters.
 - **My best program here:** [School Coop Item](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so it won't always be copy and pasted. Using extends makes creating specialized subclasses much faster and with "@Override", it lets me customize a subclass's behavior, like printing a brand new output such as an item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
+- **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so they won't always be copied and pasted. Using extends makes creating specialized subclasses much faster, and with "@Override", it lets me customize a subclass's behavior, like printing a brand new output such as an item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
 - **What was hard, and what helped:** (School Coop Item (Inheritance)). The School Coop Item (Inheritance) felt tricky when you shouldn't forget to add extends and super() in other subclasses. Reviewing how the parent and child classes work and connect helped everything click.
 - **My best program here:** [School Coop Item (Inheritance)](05-Inheritance)
 
