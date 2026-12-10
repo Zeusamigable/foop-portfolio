@@ -59,7 +59,7 @@ In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly
 ### Topic 2: Control Structures
 - **What I learned:** This lesson introduced if-else statements, switch cases, and nested loops, which are very essential for any rookie programmer. I learned how user input shapes a program's output depending on the conditions it meets, and how while, do-while, and for loops allow me to repeat actions automatically like accumulating deposits in Savings Goal instead of typing the same code over and over again. 
 - **What was hard, and what helped:** (E-Wallet Program). Building the E-Wallet Program was tough because I didn't know how to manage switch menu options, conditions, and loops all together in one flow. Breaking my code into smaller steps helped me catch errors early.
-- **My best program here:** [Savings Goal](02-Control-Structures)
+- **My best program here:** [Savings Goal](02-Control-Structures/Looping%20Statements/Savings%20Goal)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** Using methods made my code much cleaner and more compact by letting me reuse prompts and calculations easily. I love using methods because they make my program easier to maintain. Arrays, on the other hand, let me store multiple values of the same data type in one place, such as storing scores and using a for loop with .length in other programs, making them great for organizing groups of data quickly.
