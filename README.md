@@ -45,20 +45,20 @@ Now, I realize programming is so much more complicated, but I have learned plent
 In Control Structures, inside the Nested Loops, break and continue folder, there is a program called Classroom Seat Plan, which reads the number of rows and number of seats per row. I am proud of that because it made me realize how fun loops can be and how heavily they are utilized in software.
 
 ### The program that almost made me give up
-In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly made me quit. Arrays are not my forte, and trying to integrate them is very complicated for me as it felt overwhelming. 
+In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly made me quit. Arrays are not my forte, and trying to integrate them is very complicated for me, as it felt overwhelming. 
 
 ---
 
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** I learned the basics and rules of using Java, including data types, variables and operators. These basics served as the stepping stone I needed to understand how Java logic works. Using Scanner methods like nextInt() and nextDouble() made saving user input into variables straightforward, and using printf() to format and display those values on one line made my output much cleaner.
-- **What was hard, and what helped:** (User Input). Handling user input with Scanner tripped me up at first when mixing different data types, but practicing short input-output exercises like BMI Check and checking my syntax helped me get comfortable with it.
+- **What I learned:** I learned the basics and rules of using Java, including data types, variables, and operators. These basics served as the stepping stone I needed to understand how Java logic works. Using Scanner methods like nextInt() and nextDouble() read user input into variables directly, and using printf() to format and display those values on one line made my output much cleaner.
+- **What was hard, and what helped:** (User Input). Using user input with Scanner tripped me up at first when mixing different data types, but practicing input-output exercises like the BMI Check and checking my syntax helped me get comfortable with it.
 - **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/amigable.java)
 
 ### Topic 2: Control Structures
-- **What I learned:** This lesson introduced if-else statements, switch cases, and nested loops, which are very essential for any rookie programmer. I learned how user input shapes a program's output depending on the conditions it meets, and how while, do-while, and for loops allow me to repeat actions automatically like accumulating deposits in Savings Goal instead of typing the same code over and over again. 
-- **What was hard, and what helped:** (E-Wallet Program). Building the E-Wallet Program was tough because I didn't know how to manage switch menu options, conditions, and loops all together in one flow. Breaking my code into smaller steps helped me catch errors early.
+- **What I learned:** This lesson introduced if-else statements, switch cases, and nested loops, which are essential for any rookie programmer. I learned how user input shapes a program's output depending on the conditions it meets, and how while, do-while, and for loops allow me to repeat actions automatically like accumulating deposits in Savings Goal, instead of typing the same code over and over again. 
+- **What was hard, and what helped:** (E-Wallet Program). Building the E-Wallet Program was tough because I didn't know how to manage switch menu options, conditions, and loops all together in one flow. So I broke my code into smaller steps, which helped me catch errors early.
 - **My best program here:** [Savings Goal](02-Control-Structures/Looping%20Statements/Savings%20Goal/amigable.java)
 
 ### Topic 3: Methods and Arrays
@@ -67,13 +67,13 @@ In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly
 - **My best program here:** [Grade Classificiation](03-Methods-and-Arrays/Grade%20Classificiation/amigable.java)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** Translating a UML diagram into a Java file became much easier once I understood how classes work. Classes act like blueprints while objects hold the real-world details, which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting initial private field values easier and faster alongside getters and setters.
-- **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return through getters.
+- **What I learned:** Classes reminded me of UML diagrams and turning it into a Java code, which made it much easier once I understood how classes work. Classes act like blueprints, while objects hold the real-world details, which makes them useful for things like user accounts or inventory items. I also like how parameterized constructors make setting private field values easier and faster alongside getters and setters.
+- **What was hard, and what helped:** (School Coop Item). The School Coop Item program took me a while to connect with the main class because of the setters and getters logic. I understood it by practicing how parameters pass values into setters and return values through getters.
 - **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
 
 ### Topic 5: Inheritance
-- **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so they won't always be copied and pasted. Using extends makes creating specialized subclasses much faster, and with "@Override", it lets me customize a subclass's behavior, like printing a brand new output such as an item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
-- **What was hard, and what helped:** (School Coop Item (Inheritance)). The School Coop Item (Inheritance) felt tricky when you shouldn't forget to add extends and super() in other subclasses. Reviewing how the parent and child classes work and connect helped everything click.
+- **What I learned:** With inheritance, subclasses can reuse attributes and methods from a parent class so they won't always be copied and pasted. Using extends makes creating specialized subclasses much faster, and with "@Override", it lets me customize a subclass's behavior, like printing a brand-new output such as the item summary in School Coop Item (Inheritance) rather than relying on the parent class's version.
+- **What was hard, and what helped:** (School Coop Item (Inheritance)). The School Coop Item (Inheritance) felt tricky when I forgot to add extends and super() in other subclasses. I kept on reviewing how the parent and child classes work and connect, which helped everything click, but I still need practice with it.
 - **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java)
 
 ---
@@ -81,8 +81,8 @@ In Classes & Objects, the Hands-On Activity, which requires using arrays, nearly
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Yes- as I continued participating in the lessons and coding activities, I am still certain of taking CS for college. Learning the fundamentals of Java showed me that even when debugging gets frustrating, solving a problem and watching my code finally work is genuinely rewarding. Pre-CS confirmed that this is the field I want to pursue. 
+Yes, as I continue participating in lessons and coding activities, I am still certain of taking CS for college. Learning the fundamentals of Java showed me that even when debugging gets frustrating, solving a problem and watching my code finally work is truly rewarding. Pre-CS confirmed that this is the field I want to pursue. 
 
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-Continue to strive harder and don't be intimidated when your code doesn't work on the first try. With AI rapidly changing our profession, we should always self-learn just to catch up but always take time to understand how and why your code works. Keep practicing and remember that even small progress counts.
+Continue to strive harder and don't be intimidated when your code doesn't work on the first try. With AI rapidly changing our profession, we shouldn't wait, but start self-learning to catch up, but always keep in mind to take your time to understand how and why your code works. Keep practicing and remember that even small progress counts.
